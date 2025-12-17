@@ -1,0 +1,27 @@
+/* src/components/TimelineView/index.css */
+.timeline-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .timeline-container {
+    width: 95%;
+    padding: 20px 0;
+  }
+}
+
+.main-heading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: #0967d2;
+}
+
+@media (max-width: 576px) {
+  .main-heading {
+    font-size: 40px;
+  }
+}
